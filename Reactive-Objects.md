@@ -15,7 +15,8 @@ Reactive Proxys automatically warp any class to make them reactive
 **Cons** :
 
 * You cannot instantane the class with the constructor
-* You need to declare a constructor even if its an empty one
+* ~~You need to declare a constructor even if its an empty one~~
+
 
 **Example**
 ```java
@@ -24,7 +25,6 @@ class Person{
   public void setName(String name){
     this.name = name;
   }
-  public Person(){}
 }
 ```
 Proxy creation
