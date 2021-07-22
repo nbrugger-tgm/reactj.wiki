@@ -40,7 +40,7 @@ public class Preferences{
 
 #### Reactivity
 
-In order to make this class useful to ReactJ you have to make it `reactive`. This can be done in several ways. The detailed description can be found [here](Model.md). We will just go with the easiest approach.
+In order to make this class useful to ReactJ you have to make it `reactive`. This can be done in several ways. The detailed description can be found [here](Model). We will just go with the easiest approach.
 
 Add `ProxySubject` as markup interface
 
@@ -78,7 +78,7 @@ To prevent such cases we advise to make the constructor private or protected
 
 > I use swing in this example, but every UI framework is compatible. Further if you use swing you should use `reactj-swing` which contains "ready to use" components
 
-A more detailed description can be found here : [Components](Components.md)
+A more detailed description can be found here : [Components](Components)
 
 The Component is what the object will be displayed onto. Its not the whole UI it is just for a Preferences Object.
 
@@ -112,7 +112,7 @@ public class PreferenceView extends ReactiveView<JPanel, Preferences> {
 ```
 ### `createBindings(ReactiveBinder)`
 
-#### [Detailed Documentation](Binding.md)
+#### [Detailed Documentation](Binding)
 
 This is the most important part. In here we tell the View
 1. Where and how to display values from the object
