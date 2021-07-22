@@ -38,6 +38,8 @@ public class Preferences{
 }
 ```
 
+***
+
 #### Reactivity
 
 In order to make this class useful to ReactJ you have to make it `reactive`. This can be done in several ways. The detailed description can be found [here](Model). We will just go with the easiest approach.
@@ -48,6 +50,8 @@ Add `ProxySubject` as markup interface
 public class Preferences implements ProxySubject { 
 ```
 You do not need to implement anything
+
+***
 
 #### Instanciation
 
@@ -110,6 +114,9 @@ public class PreferenceView extends ReactiveView<JPanel, Preferences> {
     private JSlider slider;
     private JButton reset;
 ```
+
+***
+
 ### `createBindings(ReactiveBinder)`
 
 #### [Detailed Documentation](Binding)
@@ -140,12 +147,16 @@ binder.bind("volume", slider::setValue,i -> (int)(i*100));
 ```
 This lambda acts as a converter, you also need this if the type is not matching.
 
+***
+
 ### Type converting
 
 Lets imagine `slider` is a *JLabel* so it just accepts text(strings). So we need to convert from float to string
 ```java
 binder.bind("volume", slider::setText,Float::toString);
 ```
+
+***
 
 ### Bidirectional Binding
 
@@ -188,7 +199,7 @@ pv.setData(objectOfChoice);
 
 # Full code
 
-## Properties.java
+## `Properties.java`
 ```java
 public class Preferences implements ProxySubject{
     private float volume = 0.5f;
