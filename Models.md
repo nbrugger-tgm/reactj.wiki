@@ -1,5 +1,3 @@
-# Models & Reactive Objects
-
 ## Explanation
 
 To detect changes in an object the object has to be reactive. This ensures that we can display changes in this object. This is not a trivial task so there are drawbacks. In order to be convenient and counteract the drawbacks, we created many different forms of reactive objects so you can choose one for your applications. The functionality is the same for every approach.
