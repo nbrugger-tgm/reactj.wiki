@@ -60,7 +60,7 @@ Properties props = ReactiveObject.create(Properties.class);
 | Pro | Con |
 |-----|-----|
 | Beside the instantiation you have no restrictions at all | Uses Runtime generated classes |
-| This design allows to extend from any class(more: [inheritance](#inheritance)) | implementing an interface without "using" or implementing it is uncommon |
+| This design allows to extend from any class(more: [inheritance](#reactiveresolution)) | implementing an interface without "using" or implementing it is uncommon |
 | | You **cannot** use `new` to create instances of this class|
 
 ***
@@ -89,7 +89,7 @@ propsProx.setStrategy(REACT_ON_SETTER);//(optional)
 | Pro | Con |
 |-----|-----|
 | You can define all which methods cause a UI reaction | Uses Runtime generated classes |
-| This design allows to extend from any class(more: [inheritance](#inheritance)) | Bulky instantiation |
+| This design allows to extend from any class(more: [inheritance](#reactiveresolution)) | Bulky instantiation |
 | | You end up with two objects that you need to keep both |
 | | You cannot use `new` to create instances of this class |
 
@@ -113,7 +113,7 @@ In the end it is just an empty class that derives from the class you want to use
 @ReactivResolution(DEEP)
 public ReactivePropertie extends ThirdPartyClass implements Reactive Subject {}
 ``` 
-More info about `@ReactivResolution` see [inheritance](#inheritance)
+More info about `@ReactivResolution` see [inheritance](#reactiveresolution)
 
 ## Annotations
 
