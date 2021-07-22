@@ -170,7 +170,7 @@ To do this we need to do two things:
 
 The second step is if you don't want changes to be immediately importet. Like in a setting menue where you have to click `apply`.
 
-To create a bidirectional binding e use `bindBi` and we need to specify how to get the value out of the UI (in this case slider.getValue()).
+To create a bidirectional binding we use `bindBi` and we need to specify how to get the value out of the UI (in this case slider.getValue()).
 ##### Bind "volume" to `slider::setValue` and "slider::getValue"
 ```java
 bindBi("volume", slider::setValue, slider::getValue, out -> out/100f, in -> (int)(in * 100)); 
