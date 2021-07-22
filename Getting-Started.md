@@ -23,6 +23,8 @@ It updates values/fields in the UI if the object they originate from changes, an
 
 The first thing needed is the Model. The model is the data, might it be your setting/preferences object or a Todo-task.
 
+#### [Detailed Guide](Models)
+
 #### Pojo
 
 When creating the class you do not need to do anything extraordinary. But it is **very important** that you fully encapsulate all fields/attributes. This means that every attribute/field of the class is `private`. If you need to access the fields (for non-ui things) you need to create getters and setters 
@@ -42,7 +44,7 @@ public class Preferences{
 
 #### Reactivity
 
-In order to make this class useful to ReactJ you have to make it `reactive`. This can be done in several ways. The detailed description can be found [here](Model). We will just go with the easiest approach.
+In order to make this class useful to ReactJ you have to make it `reactive`. This can be done in several ways. The detailed description can be found [here](Models). We will just go with the easiest approach.
 
 Add `ProxySubject` as markup interface
 
