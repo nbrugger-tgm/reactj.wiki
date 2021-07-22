@@ -1,3 +1,12 @@
+# Table of content
+
+* [Architecture & Use](#architecture--use)
+* [Model](#model)
+* [UI](#componentui)
+    * [Bindings](#createbindingsreactivebinder)
+        * [Bidirectional](#bidirectional-binding)
+* [Code example](#full-code)
+
 # Getting Started
 
 The goal here is to explain the basic functionality and show examples of how to use them
