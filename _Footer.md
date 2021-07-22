@@ -1,3 +1,3 @@
 Useful references
 
-[Models & Reactive Objects](Models) | [Components & Views & Observers](Components) | [Binding & Operations](Bindings.md) | [Events](Events)
+[Models & Reactive Objects](Models) | [Components & Views & Observers](Components) | [Binding & Operations](Bindings) | [Events](Events)
