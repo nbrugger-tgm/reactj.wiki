@@ -232,7 +232,8 @@ public class PreferenceView extends ReactiveView<JPanel, Preferences> {
     public void createBindings(ReactiveBinder<Preferences> binder) {
         binder.bindBi("volume",
             slider::setValue, slider::getValue,
-            out -> out/100f, in -> (int)(in * 100)
+            out -> out/100f,
+            in -> (int)(in * 100)
         ); //just multiline to be readable better
         slider.addOnChangeListener(binder::react);
     }
